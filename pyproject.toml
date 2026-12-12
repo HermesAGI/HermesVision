@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "hermesvision"
+version = "0.1.0"
+description = "Exact address-based RGB image change observation for AI agents"
+readme = "README.md"
+license = {file = "LICENSE"}
+classifiers = ["License :: OSI Approved :: Apache Software License"]
+requires-python = ">=3.10"
+dependencies = ["Pillow>=12.0.0,<13"]
+
+[project.scripts]
+hermesvision = "hermesvision.delta:cli"
+
+[tool.setuptools.packages.find]
+include = ["hermesvision*"]
