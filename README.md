@@ -6,6 +6,14 @@ Exact spatial change observation for AI agents.
 
 HermesVision compares two explicitly selected RGB PNG images without model inference. It reports which addressed regions changed, their bounding rectangles, the overall change bounding box and source SHA-256 hashes. Its result is suitable for consumption by a text model, a multimodal model, or ordinary software.
 
+## FENIRVA and the HermesAGI ecosystem
+
+HermesVision is an independent open-source project within the broader HermesAGI research ecosystem. [FENIRVA — Intelligence Reborn](https://fenirva.top/) is our AI platform for conversational and creative workflows. The public HermesVision module is independently installable and does not require FENIRVA or any private Hermes components.
+
+### Spatial observation for text-only AI models
+
+An external mathematical visual sensor can give even a small text-only language model access to structured information about changes in images, without requiring a vision encoder or image tokens. In preliminary CPU-only synthetic tests with Nanbeige 4.3 3B Chiseled, a lightweight text adapter enabled the model to interpret change locations and identify a target interface panel or observation status. It answered 7 of 9 cases correctly in one test and 8 of 13 on an expanded set with new images; both sets included negative controls. This is evidence of partial tool-assisted spatial perception, not native vision or a general image-recognition benchmark. The model can still misinterpret positions, and the current module does not identify objects or colors.
+
 ## Quick start
 
 Python 3.10+ and Pillow 12.x are required. From the repository directory:
@@ -58,3 +66,5 @@ Voluntary support helps maintain HermesVision and independent AI research. Suppo
 ## Русский
 
 HermesVision — независимый математический модуль для ИИ и обычных программ. Он точно определяет, какие из 768 адресных областей двух кадров изменились, и выдаёт координаты с проверкой хешей. Это не нейросетевое распознавание и не непрерывный видеопоток. Установка и тесты описаны выше.
+
+HermesVision входит в экосистему разработок HermesAGI и связан с исследованиями [FENIRVA](https://fenirva.top/). Даже небольшая текстовая модель без встроенного зрения может получать информацию об изменениях изображений через внешний математический сенсор; предварительные испытания подтверждают частичное, но пока не полностью надёжное пространственное восприятие.
