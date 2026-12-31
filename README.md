@@ -2,7 +2,7 @@
 
 Exact spatial change observation for AI agents.
 
-**Release candidate v0.1.0 — not yet published.**
+**Version 0.1.0 — initial open-source release.**
 
 HermesVision compares two explicitly selected RGB PNG images without model inference. It reports which addressed regions changed, their bounding rectangles, the overall change bounding box and source SHA-256 hashes. Its result is suitable for consumption by a text model, a multimodal model, or ordinary software.
 
@@ -45,7 +45,7 @@ The result contains changed addresses, not the changed pixel payload. It does no
 
 ## License and support
 
-Apache License 2.0 has been selected for the public release. See [LICENSE](LICENSE). Copyright 2026 Nikolai Vins (Николай Винс). HermesAGI is the project brand.
+HermesVision is licensed under Apache License 2.0. See [LICENSE](LICENSE). Copyright 2026 Nikolai Vins (Николай Винс). HermesAGI is the project brand.
 
 **Developer and stated copyright holder:** Nikolai Vins. **Planned commercial representative and publisher:** Mailim-Kazakhstan LLP, subject to formal written authorization. Commercial services are separate from the free Apache 2.0 software license. See [NOTICE](NOTICE). No payment is required to use the software.
 
